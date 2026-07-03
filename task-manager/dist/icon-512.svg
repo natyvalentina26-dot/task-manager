@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Task Manager icon">
+  <rect width="512" height="512" rx="120" fill="#3b5bdb"/>
+  <rect x="108" y="130" width="296" height="252" rx="46" fill="#ffffff"/>
+  <rect x="152" y="188" width="208" height="24" rx="12" fill="#3b5bdb"/>
+  <rect x="152" y="244" width="158" height="24" rx="12" fill="#7c93ff"/>
+  <rect x="152" y="300" width="122" height="24" rx="12" fill="#c3ceff"/>
+</svg>
